@@ -1,0 +1,4 @@
+
+POST /api/roadmap/add-module	{title, slug}	create module step
+POST /api/roadmap/add-resource/:slug	{title, type, url}	add resources to module
+GET /api/roadmap/module/:slug	none	fetch module + resources
